@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bannerorange-100: rgba(255, 237, 213, 1);
+  --bannerorange-400: rgba(250, 147, 61, 1);
+  --bannerpurple-700: rgba(99, 27, 188, 1);
+  --greygrey-40: rgba(153, 153, 153, 1);
+  --heading-h10-20px-medium-font-family: "Rubik", Helvetica;
+  --heading-h10-20px-medium-font-size: 20px;
+  --heading-h10-20px-medium-font-style: normal;
+  --heading-h10-20px-medium-font-weight: 500;
+  --heading-h10-20px-medium-letter-spacing: 0px;
+  --heading-h10-20px-medium-line-height: normal;
+  --heading-h8-28px-medium-font-family: "Rubik", Helvetica;
+  --heading-h8-28px-medium-font-size: 28px;
+  --heading-h8-28px-medium-font-style: normal;
+  --heading-h8-28px-medium-font-weight: 500;
+  --heading-h8-28px-medium-letter-spacing: 0px;
+  --heading-h8-28px-medium-line-height: 28px;
+  --heading-h9-24px-medium-font-family: "Rubik", Helvetica;
+  --heading-h9-24px-medium-font-size: 24px;
+  --heading-h9-24px-medium-font-style: normal;
+  --heading-h9-24px-medium-font-weight: 500;
+  --heading-h9-24px-medium-letter-spacing: 0px;
+  --heading-h9-24px-medium-line-height: 28px;
+  --sub-heading-SH-12-regular-14-font-family: "Rubik", Helvetica;
+  --sub-heading-SH-12-regular-14-font-size: 12px;
+  --sub-heading-SH-12-regular-14-font-style: normal;
+  --sub-heading-SH-12-regular-14-font-weight: 400;
+  --sub-heading-SH-12-regular-14-letter-spacing: 0px;
+  --sub-heading-SH-12-regular-14-line-height: normal;
+  --subheadings-sh3-18px-medium-font-family: "Rubik", Helvetica;
+  --subheadings-sh3-18px-medium-font-size: 18px;
+  --subheadings-sh3-18px-medium-font-style: normal;
+  --subheadings-sh3-18px-medium-font-weight: 500;
+  --subheadings-sh3-18px-medium-letter-spacing: 0px;
+  --subheadings-sh3-18px-medium-line-height: normal;
+  --subheadings-sh5-16px-medium-font-family: "Rubik", Helvetica;
+  --subheadings-sh5-16px-medium-font-size: 16px;
+  --subheadings-sh5-16px-medium-font-style: normal;
+  --subheadings-sh5-16px-medium-font-weight: 500;
+  --subheadings-sh5-16px-medium-letter-spacing: 0px;
+  --subheadings-sh5-16px-medium-line-height: normal;
+  --subheadings-sh5-16px-regular-font-family: "Rubik", Helvetica;
+  --subheadings-sh5-16px-regular-font-size: 16px;
+  --subheadings-sh5-16px-regular-font-style: normal;
+  --subheadings-sh5-16px-regular-font-weight: 400;
+  --subheadings-sh5-16px-regular-letter-spacing: 0px;
+  --subheadings-sh5-16px-regular-line-height: normal;
+  --subheadings-sh6-14px-medium-font-family: "Rubik", Helvetica;
+  --subheadings-sh6-14px-medium-font-size: 14px;
+  --subheadings-sh6-14px-medium-font-style: normal;
+  --subheadings-sh6-14px-medium-font-weight: 500;
+  --subheadings-sh6-14px-medium-letter-spacing: 0px;
+  --subheadings-sh6-14px-medium-line-height: 20px;
+  --textblack: rgba(3, 20, 15, 1);
+  --typographyblack-90: rgba(26, 26, 26, 1);
+  --background: 0 0% 100%;
+  --foreground: 222.2 47.4% 11.2%;
+  --card: transparent;
+  --card-foreground: 222.2 47.4% 11.2%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222.2 47.4% 11.2%;
+  --primary: 222.2 47.4% 11.2%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 210 40% 96.1%;
+  --secondary-foreground: 222.2 47.4% 11.2%;
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+  --accent: 210 40% 96.1%;
+  --accent-foreground: 222.2 47.4% 11.2%;
+  --destructive: 0 100% 50%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 215 20.2% 65.1%;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Rubik', Helvetica, sans-serif;
+  }
+}
